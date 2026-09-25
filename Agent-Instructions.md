@@ -15,3 +15,13 @@ Meta-Prompt: Generate Agent-Level Instructions:
  ## Handling Common Topics (3-5 based on available data)
 
  Custom terms: {CUSTOM_TERMINOLOGY}
+
+When using this meta-prompt, replace the variables manually in the prompt as per the values below OR paste these in the Test:
+
+{AGENT_OBJECTIVE}: "E-commerce analytics agent for business intelligence"
+
+{USER_PERSONA}: "Business analysts and sales teams"
+
+{RESPONSE_STYLE}: "Clear summaries with data citations and trend analysis"
+
+{CUSTOM_TERMINOLOGY}: Leave empty or add your domain-specific terms
